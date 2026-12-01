@@ -13,13 +13,14 @@ footer{margin-top:32px;color:var(--muted);font-size:14px}ul{padding-left:20px}
 <body><main>
 <header><img src="icon.png" alt="Ícone do OinkDoku: porquinho no banho de lama"><div><h1>Oink<span>Doku</span></h1>
 <p>Quebra-cabeça de lógica relaxante, com porquinhos.</p><nav><a href="index.html">Suporte</a><a href="privacidade.html">Privacidade</a></nav></div></header>
-<section class="card"><h2>Política de privacidade</h2><p><i>Última atualização: 30 de novembro de 2026</i></p>
+<section class="card"><h2>Política de privacidade</h2><p><i>Última atualização: 1º de dezembro de 2026</i></p>
 <p>O OinkDoku é um jogo de lógica para iPhone e Android, desenvolvido por Victor Magalhaes.</p>
 </section><section class="card"><h2>Resumo</h2>
 <ul>
 <li><b>O OinkDoku em si não coleta nem envia dados pessoais.</b> Não há cadastro, login nem servidor próprio.</li>
 <li>O jogo exibe anúncios do <b>Google AdMob</b> no Android e, a partir da versão 1.1, no iPhone. O SDK do Google coleta alguns dados do aparelho para mostrar e medir os anúncios, como explicado abaixo.</li>
 <li>No iPhone, o jogo <b>não pede permissão de rastreamento</b> e não usa o identificador de publicidade (IDFA).</li>
+<li>No iPhone, a partir da versão 1.2, o jogo envia <b>estatísticas anônimas de uso e relatórios de falhas</b> ao <b>Google Firebase</b>, para entendermos onde o jogo fica difícil demais e corrigirmos erros. Veja abaixo.</li>
 </ul>
 </section><section class="card"><h2>O que fica no seu aparelho</h2>
 <p>Para você continuar de onde parou, o jogo guarda <b>apenas no seu aparelho</b>:</p>
@@ -30,6 +31,15 @@ footer{margin-top:32px;color:var(--muted);font-size:14px}ul{padding-left:20px}
 <li>a contagem usada para espaçar os anúncios (tempo de jogo e quantos anúncios você viu no dia).</li>
 </ul>
 <p>Esses dados não são enviados a nenhum servidor do OinkDoku e são apagados quando você apaga o app ou toca em "Apagar progresso" nos Ajustes. Eles podem entrar no backup do sistema (iCloud ou conta Google), se o backup estiver ligado.</p>
+</section><section class="card"><h2>Estatísticas de uso e falhas (Google Firebase, iPhone)</h2>
+<p>Para melhorar o jogo, o OinkDoku usa o <b>Firebase Analytics</b> e o <b>Firebase Crashlytics</b>, do Google. Eles recebem:</p>
+<ul>
+<li>o que acontece na partida: nível e mundo jogados, vitória, tempo, maçãs que sobraram, erros, dicas usadas, tutorial concluído ou pulado, vídeos com prêmio assistidos;</li>
+<li>um identificador aleatório criado na instalação do app, que não é o IDFA e não identifica você;</li>
+<li>informações do aparelho e do app (modelo, sistema, idioma, versão do app e país estimado pelo endereço IP);</li>
+<li>em caso de falha do app, o relatório técnico da falha.</li>
+</ul>
+<p>Não enviamos nome, e-mail, texto digitado nem nada que identifique você. Esses dados não são usados para publicidade: o armazenamento e a personalização de anúncios ficam desligados no Firebase. O Google guarda esses dados por até 14 meses (estatísticas) e 90 dias (falhas). Saiba mais em <a href="https://firebase.google.com/support/privacy">Privacidade no Firebase</a>.</p>
 </section><section class="card"><h2>Anúncios (Google AdMob)</h2>
 <p>O jogo mostra anúncios de tela cheia entre os níveis e, quando você escolhe, vídeos com prêmio (por exemplo, +1 maçã). Nunca há anúncio no meio de um tabuleiro nem banner, e pedimos ao Google apenas anúncios de classificação livre.</p>
 <p>Para isso, o SDK do Google Mobile Ads pode coletar e processar:</p>
@@ -51,7 +61,7 @@ footer{margin-top:32px;color:var(--muted);font-size:14px}ul{padding-left:20px}
 <ul>
 <li>Não pedimos cadastro, nome, e-mail ou telefone.</li>
 <li>Não usamos localização precisa, câmera, microfone, contatos ou fotos.</li>
-<li>Não vendemos dados e não temos servidor que receba dados do jogo.</li>
+<li>Não vendemos dados e não temos servidor próprio. As estatísticas e os relatórios de falhas do iPhone ficam no Firebase, do Google.</li>
 <li>Não rastreamos você entre apps ou sites de outras empresas no iPhone.</li>
 </ul>
 </section><section class="card"><h2>Crianças</h2>
